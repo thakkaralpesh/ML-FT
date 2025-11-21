@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ML-FT/ML-FT.csproj">
+    <Deploy />
+  </Project>
+</Solution>
